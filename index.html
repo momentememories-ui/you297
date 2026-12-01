@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
-        * {
+- {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
@@ -68,7 +68,7 @@
             left: 0;
             width: 100vw;
             height: 100vh;
-            background-image: url('photo6.png');
+            background-image: url('photo6.webp');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -131,14 +131,14 @@
             touch-action: none;
         }
 
-        /* Final Page 5 Style (Full Screen photo5.png) */
+        /* Final Page 5 Style (Full Screen photo5.webp) */
         #page-final {
             position: fixed;
             top: 0;
             left: 0;
             width: 100vw;
             height: 100vh;
-            background-image: url('photo5.png');
+            background-image: url('photo5.webp');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -171,13 +171,13 @@
     <div class="app-container">
         <div class="scratch-wrapper" id="scratch-wrapper">
             <div class="scratch-area">
-                <img id="reveal-img" src="photo1.jpg" alt="Memory">
+                <img id="reveal-img" src="photo1.webp" alt="Memory">
                 <canvas id="scratch-canvas"></canvas>
             </div>
         </div>
     </div>
 
-    <!-- PAGE 5 (Full Screen photo5.png) -->
+    <!-- PAGE 5 (Full Screen photo5.webp) -->
     <div id="page-final"></div>
 
     <script>
@@ -220,7 +220,7 @@
         }
 
         // Photos Config
-        const photos = ['photo1.jpg', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg'];
+        const photos = ['photo1.webp', 'photo2.webp', 'photo3.webp', 'photo4.webp'];
         let currentStep = 0;
 
         const scratchWrapper = document.getElementById('scratch-wrapper');
